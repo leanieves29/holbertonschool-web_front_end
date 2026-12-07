@@ -12,6 +12,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `5-index.html`: adds a header, main with multiple sections, and a footer.
 - `6-index.html`: adds articles to sections in the main element.
 - `7-index.html`: adds a header with a nav.
+- `8-index.html`: adds a heading to the main element.
 
 ## Requirements
 
