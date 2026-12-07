@@ -8,6 +8,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `1-index.html`: adds the head and body sections inside the html element.
 - `2-index.html`: fills the head with the charset, the viewport, a title, a description and the favicon links.
 - `3-index.html`: adds a header, main, and footer.
+- `article.html`: adds an article with a header, main, aside, and footer.
 
 ## Requirements
 
