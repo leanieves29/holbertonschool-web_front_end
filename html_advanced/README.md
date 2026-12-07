@@ -7,6 +7,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `0-index.html`: Create the first webpage with the HTML5 doctype and an empty `html` element with `lang="en"` and `dir="ltr"` attributes.
 - `1-index.html`: adds the head and body sections inside the html element.
 - `2-index.html`: fills the head with the charset, the viewport, a title, a description and the favicon links.
+- `3-index.html`: adds a header, main, and footer.
 
 ## Requirements
 
