@@ -31,7 +31,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `24-index.html`: puts the navigation and social links in unordered lists
 - `25-index.html`: adds a secondary navigation menu to the footer
 - `26-styleguide.html`: adds examples of lists to the styleguide
-
+- `27-index.html`: adds a horizontal rule and copyright line to the footer
 
 ## Requirements
 
