@@ -44,6 +44,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `index.html`: creates the final page with social media icons
 - `38-styleguide.html`: adds a video player to the styleguide
 - `39-styleguide.html`: adds an audio player to the styleguide
+- `styleguide.html`: creates the final styleguide with an iframe example
 
 ## Requirements
 
