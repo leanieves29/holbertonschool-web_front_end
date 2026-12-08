@@ -18,6 +18,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `11-styleguide.html`: creates a styleguide page showing the six heading levels
 - `12-index.html`: adds paragraphs to the homepage sections
 - `13-styleguide.html`: adds a paragraph section to the styleguide
+- `14-index.html`: adds the company name in a span in the header
 
 ## Requirements
 
