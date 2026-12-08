@@ -14,6 +14,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `7-index.html`: adds a header with a nav.
 - `8-index.html`: adds a heading to the main element.
 - `9-index.html`: adds level 2 headings to the sections
+- `10-index.html`:adds level 3 headings to Services, Works, About Us and Latest news
 ## Requirements
 
 - Valid HTML5 (checked with the W3C validator, except task 0).
