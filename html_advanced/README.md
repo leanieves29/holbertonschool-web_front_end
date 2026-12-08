@@ -38,6 +38,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `31-index.html`: adds the address and the latest news authors
 - `32-styleguide.html`: adds a typography section to the styleguide
 - `33-styleguide.html`: adds a table example to the styleguide
+- `34-styleguide.html`: adds details examples to the styleguide
 
 ## Requirements
 
