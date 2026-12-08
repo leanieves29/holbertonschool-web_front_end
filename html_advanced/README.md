@@ -40,7 +40,8 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `33-styleguide.html`: adds a table example to the styleguide
 - `34-styleguide.html`: adds details examples to the styleguide
 - `35-index.html`: replaces the text logo with an image logo
-
+- `36-index.html`:adds images to the Works, About Us, Latest news and Testimonials sections
+ 
 ## Requirements
 
 - Valid HTML5 (checked with the W3C validator, except task 0).
