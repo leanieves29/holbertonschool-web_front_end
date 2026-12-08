@@ -42,6 +42,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `35-index.html`: replaces the text logo with an image logo
 - `36-index.html`:adds images to the Works, About Us, Latest news and Testimonials sections
 - `index.html`: creates the final page with social media icons
+- `38-styleguide.html`: adds a video player to the styleguide
 
 ## Requirements
 
