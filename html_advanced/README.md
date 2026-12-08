@@ -35,6 +35,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `28-styleguide.html`: adds a horizontal rule example to the styleguide
 - `29-styleguide.html`: adds client quotes to the Testimonials section
 - `30-styleguide.html`: adds examples of quotes to the styleguide
+- `31-index.html`: adds the address and the latest news authors
 
 ## Requirements
 
