@@ -20,6 +20,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `13-styleguide.html`: adds a paragraph section to the styleguide
 - `14-index.html`: adds the company name in a span in the header
 - `15-index.html`: wraps the header, section and footer contents in divs
+- `16-index.html`: splits the sections into a header and a content div
 
 ## Requirements
 
