@@ -25,6 +25,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `18-index.html`: links the logo to the home page
 - `19-index.html`: creates the About, Latest news and Contact pages
 - `20-index.html`: adds navigation links to the header
+- `21-index.html`: adds social media links to the footer
 
 ## Requirements
 
