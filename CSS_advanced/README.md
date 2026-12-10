@@ -13,6 +13,8 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `favicon.jpg`, `logo-black.png`, and `logo-white.png`
 - `styles/1-style.css`: Effortless transitions when scrolling. Smooth scrolling on the `html` element with `scroll-behavior: smooth`.
 - `styles/2-style.css`: Do you know your color values? Sets the text colors for body, anchors, `card-category` and `section-tagline`, and hides `visually-hidden` elements.
+- `styles/3-style.css`: Reuse and repeat. Defines the color custom properties on `:root` and uses them for `body`, anchors, `card-category` and `section-tagline`.
+
 
 ## Requirements
 
