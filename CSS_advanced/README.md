@@ -21,6 +21,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/8-style.css`: Defining line heights. Defines the `line-height-*` custom properties on `:root` and sets the `body` line height to `line-height-base`.
 - `styles/9-style.css`: Links are decorated by default, time to remove them. Removes the text decoration from anchor elements with `text-decoration: none`.
 - `styles/10-style.css`: Centering the section titles. Adds the `section-header-align` custom property and uses it for the `section-header` class.
+- `styles/11-style.css`: Add more styles to the section tagline. Adds the `section-tagline-transform` custom property and styles `section-tagline` with the title font, uppercase text and bold weight.
 
 ## Requirements
 
