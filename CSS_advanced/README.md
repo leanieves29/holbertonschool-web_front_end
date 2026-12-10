@@ -17,6 +17,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/4-style.css`: Variables for storing certain font types. Defines `font-family-base` and `font-family-title` on `:root` and uses them for `body` and the six heading levels.
 - `styles/5-style.css`: Variables for the font size. Defines the `font-size-*` custom properties, sets `html` to 62.5% and `body` to `font-size-medium`.
 - `styles/6-style.css`: Variables for the font-weight. Defines `font-weight-regular` and `font-weight-bold` on `:root` and uses them for `body` and the headings.
+- `styles/7-style.css`: Integrating Google Fonts into the CSS file. Adds `Open Sans` as the first choice for `font-family-base` and `Raleway` for `font-family-title`.
 
 ## Requirements
 
