@@ -1,0 +1,21 @@
+# CSS - Advanced
+
+This project introduces advanced CSS concepts through a series of web pages for the fictional company **Techium**. Topics include selectors, the box model, positioning, float-based grid systems, pseudo-classes, gradients, transforms, and animations.
+
+## Images
+
+The `images/` directory contains ten high-resolution Unsplash images and the provided favicon and logos:
+
+- `pic-about-01.jpg`
+- `pic-work-01.jpg` through `pic-work-03.jpg`
+- `pic-article-01.jpg` through `pic-article-03.jpg`
+- `pic-person-01.jpg` through `pic-person-03.jpg`
+- `favicon.jpg`, `logo-black.png`, and `logo-white.png`
+
+## Requirements
+
+- Use valid HTML5 and CSS (checked with the W3C validator).
+- Files are interpreted in Chrome 78.x.
+- Start every file with a comment describing its task.
+- End every file with a newline.
+- Always spell the company name **Techium**.
