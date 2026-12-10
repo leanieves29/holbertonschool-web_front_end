@@ -16,6 +16,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/3-style.css`: Reuse and repeat. Defines the color custom properties on `:root` and uses them for `body`, anchors, `card-category` and `section-tagline`.
 - `styles/4-style.css`: Variables for storing certain font types. Defines `font-family-base` and `font-family-title` on `:root` and uses them for `body` and the six heading levels.
 - `styles/5-style.css`: Variables for the font size. Defines the `font-size-*` custom properties, sets `html` to 62.5% and `body` to `font-size-medium`.
+- `styles/6-style.css`: Variables for the font-weight. Defines `font-weight-regular` and `font-weight-bold` on `:root` and uses them for `body` and the headings.
 
 ## Requirements
 
