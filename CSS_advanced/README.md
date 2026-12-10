@@ -24,6 +24,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/11-style.css`: Add more styles to the section tagline. Adds the `section-tagline-transform` custom property and styles `section-tagline` with the title font, uppercase text and bold weight.
 - `styles/12-style.css`: Adding more styling to the section title. Adds the `section-title-margin` and `section-title-color` custom properties and a `section-title` rule.
 - `styles/13-style.css`: Pseudo classes. Styles the link, visited, hover and active states of anchors in that order.
+- `styles/14-style.css`: Resetting the CSS stylesheet for browser consistency. Adds necolas' `normalize.css` to the stylesheet.
 
 ## Requirements
 
