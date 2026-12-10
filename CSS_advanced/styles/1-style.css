@@ -1,0 +1,4 @@
+/* Task 1: Effortless transitions when scrolling. Smooth scrolling on the html element. */
+html {
+	scroll-behavior: smooth;
+}

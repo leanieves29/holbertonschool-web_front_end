@@ -11,6 +11,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `pic-article-01.jpg` through `pic-article-03.jpg`
 - `pic-person-01.jpg` through `pic-person-03.jpg`
 - `favicon.jpg`, `logo-black.png`, and `logo-white.png`
+- `styles/1-style.css`: Effortless transitions when scrolling. Smooth scrolling on the `html` element with `scroll-behavior: smooth`.
 
 ## Requirements
 
