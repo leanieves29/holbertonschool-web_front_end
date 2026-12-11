@@ -29,6 +29,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/16-style.css`: Styling the container. Adds a `container` rule that sets the width to `960px` and evenly distributes the left and right margins with `auto`.
 - `styles/17-style.css`: Adding padding to sections. Adds padding custom properties and applies them to `section`, `section-header`, `section-body`, `section-footer` and `footer`.
 - `styles/18-style.css`: Customizing the navbar. Floats `navbar-menu` to the right, adds the nav item custom properties and styles `nav`, `nav-item`, `nav-link` and the link hover color.
+- `styles/19-style.css`: Grid styling and custom variables. Adds the `section-tagline-margin` property, the `row` list and column classes, and the footer copyright and list styles.
 
 ## Requirements
 
