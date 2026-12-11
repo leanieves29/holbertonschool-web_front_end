@@ -39,6 +39,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/26-style.css`: Add border radius to images. Centers the testimonial cards, makes the `card-avatar` images round and styles the `cite` names.
 - `styles/27-style.css`: Styling the section hero. Sets the hero background size, adds a bottom margin to its title and pads `section-inner`.
 - `styles/28-style.css`: Fixing the header and menu navigation bar. Adds the header custom properties, pads the `header` and positions the `header-logo` link.
+- `styles/29-style.css`: Styling and custom properties for the nav. Changes `nav-item-link-hover` to white and adds a `::before` bar that appears when a nav item is hovered.
 
 ## Requirements
 
