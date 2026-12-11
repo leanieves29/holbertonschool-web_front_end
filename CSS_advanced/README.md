@@ -31,6 +31,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/18-style.css`: Customizing the navbar. Floats `navbar-menu` to the right, adds the nav item custom properties and styles `nav`, `nav-item`, `nav-link` and the link hover color.
 - `styles/19-style.css`: Grid styling and custom variables. Adds the `section-tagline-margin` property, the `row` list and column classes, and the footer copyright and list styles.
 - `styles/20-style.css`: Clear the context of the grid. Adds a `row::after` rule that clears the floated columns.
+- `styles/21-style.css`: Simplify the col- selector. Moves the shared `float` and `padding` into a `[class^="col-"]` rule, leaving only the widths on `col-1-3` and `col-1-2`.
 
 ## Requirements
 
