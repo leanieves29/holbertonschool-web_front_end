@@ -35,6 +35,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/22-style.css`: Add a dark theme to sections. Redefines `text-color` and `section-title-color` and sets a black background for `data-section-theme="dark"`.
 - `styles/23-style.css`: Fix issues for dark theme. Colors `footer-address` with `text-color`, displays `social-link` as a block and fills its `svg` icons with `text-color`.
 - `styles/24-style.css`: Add background and hover state to services. Removes the margin on the service card titles and styles the service card links and their hover state.
+- `styles/25-style.css`: Add border to the button. Adds the button custom properties, the `button` class and its hover state, and a white `button-color` for the dark theme.
 
 ## Requirements
 
