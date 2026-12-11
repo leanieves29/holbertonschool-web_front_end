@@ -27,6 +27,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/14-style.css`: Resetting the CSS stylesheet for browser consistency. Adds necolas' `normalize.css` to the stylesheet.
 - `styles/15-style.css`: Add universal box-sizing. Adds a rule for `*`, `*::before` and `*::after` that sets `box-sizing: border-box`, placed just before the `html` rule.
 - `styles/16-style.css`: Styling the container. Adds a `container` rule that sets the width to `960px` and evenly distributes the left and right margins with `auto`.
+- `styles/17-style.css`: Adding padding to sections. Adds padding custom properties and applies them to `section`, `section-header`, `section-body`, `section-footer` and `footer`.
 
 ## Requirements
 
