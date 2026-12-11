@@ -41,6 +41,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/28-style.css`: Fixing the header and menu navigation bar. Adds the header custom properties, pads the `header` and positions the `header-logo` link.
 - `styles/29-style.css`: Styling and custom properties for the nav. Changes `nav-item-link-hover` to white and adds a `::before` bar that appears when a nav item is hovered.
 - `styles/30-style.css`: Fix the works section. Positions the `card-work` cards, crops the images, adds the dark hover overlay and shows the title and its clickable link on hover.
+- `styles/31-style.css`: Add quotes decoration on testimonials. Positions `card-quote` relatively and adds a large light grey opening quote mark with `::before`.
 
 ## Requirements
 
