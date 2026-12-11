@@ -32,6 +32,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/19-style.css`: Grid styling and custom variables. Adds the `section-tagline-margin` property, the `row` list and column classes, and the footer copyright and list styles.
 - `styles/20-style.css`: Clear the context of the grid. Adds a `row::after` rule that clears the floated columns.
 - `styles/21-style.css`: Simplify the col- selector. Moves the shared `float` and `padding` into a `[class^="col-"]` rule, leaving only the widths on `col-1-3` and `col-1-2`.
+- `styles/22-style.css`: Add a dark theme to sections. Redefines `text-color` and `section-title-color` and sets a black background for `data-section-theme="dark"`.
 
 ## Requirements
 
