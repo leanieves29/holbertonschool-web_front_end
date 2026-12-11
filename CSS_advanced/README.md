@@ -42,6 +42,7 @@ The `images/` directory contains ten high-resolution Unsplash images and the pro
 - `styles/29-style.css`: Styling and custom properties for the nav. Changes `nav-item-link-hover` to white and adds a `::before` bar that appears when a nav item is hovered.
 - `styles/30-style.css`: Fix the works section. Positions the `card-work` cards, crops the images, adds the dark hover overlay and shows the title and its clickable link on hover.
 - `styles/31-style.css`: Add quotes decoration on testimonials. Positions `card-quote` relatively and adds a large light grey opening quote mark with `::before`.
+- `styles/32-style.css`: Incorporating transitions. Adds the transition custom properties, scales the `card-work` image and outer box on hover, and adds transitions to the nav bar, the button hover and the work cards.
 
 ## Requirements
 
