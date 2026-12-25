@@ -55,6 +55,10 @@ There is no CSS in this project, so the pages are plain on purpose.
 | [`38-styleguide.html`](38-styleguide.html) | Adds a video player to the styleguide |
 | [`39-styleguide.html`](39-styleguide.html) | Adds an audio player to the styleguide |
 | [`styleguide.html`](styleguide.html) | Creates the final styleguide with an iframe example |
+| [`favicon.ico`](favicon.ico), [`favicon.png`](favicon.png) | Icons shown in the browser tab |
+| [`logo-black.png`](logo-black.png) | Image logo for the Techium pages |
+| [`images/`](images) | Pictures used in the page sections |
+| [`README.md`](README.md) | Overview of this project |
 
 ## Usage
 
