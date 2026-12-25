@@ -23,7 +23,7 @@ Introduction to structuring web pages with HTML5. There is no CSS, so the pages 
 - `16-index.html`: splits the sections into a header and a content div
 - `17-index.html`: adds comments to make the code easier to scan
 - `18-index.html`: links the logo to the home page
-- `19-index.html`: creates the About, Latest news and Contact pages
+- `about.html`, `latest_news.html`, `contact.html`: creates the About, Latest news and Contact pages.
 - `20-index.html`: adds navigation links to the header
 - `21-index.html`: adds social media links to the footer
 - `22-index.html`: adds button links to the Hero, About Us and Contact sections
